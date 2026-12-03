@@ -4,7 +4,7 @@ __version__: `1.0`
 
 [![DOI](https://img.shields.io/badge/DOI-10.1161/CIRCGEN.122.003704-lightgrey)](https://doi.org/10.1161/CIRCGEN.122.003704)
 [![License](https://img.shields.io/badge/license-CC--BY--SA--4.0-orange)](https://choosealicense.com/licenses/cc-by-sa-4.0)
-[![DOI](https://zenodo.org/badge/6500599.svg)](https://zenodo.org/badge/latestdoi/6500599)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6500599.svg)](https://doi.org/10.5281/zenodo.6500599)
 
 
 > This README and repository accompany the paper _"Prevalence and Disease Expression of Pathogenic and Likely Pathogenic Variants Associated With Inherited Cardiomyopathies in the General Population"_ by [Bourfiss M. *et al*. **Circ Genom Precis Med. (2022)**](https://doi.org/10.1161/CIRCGEN.122.003704).
